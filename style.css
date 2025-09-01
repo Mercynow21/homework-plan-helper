@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px 40px;
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.section {
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 0 8px 8px 0;
+}
+
+.timeline {
+    border-left: 4px solid #3498db; /* Blue */
+}
+
+.tips {
+    border-left: 4px solid #2ecc71; /* Green */
+}
+
+.parent-note {
+    border-left: 4px solid #f1c40f; /* Yellow */
+}
+
+.done-check {
+    border-left: 4px solid #9b59b6; /* Purple */
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 5px;
+}
+
+.timeline h2 {
+    color: #3498db;
+}
+
+.tips h2 {
+    color: #2ecc71;
+}
+
+.parent-note h2 {
+    color: #f1c40f;
+}
+
+.done-check h2 {
+    color: #9b59b6;
+}
+
+.timeline ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.timeline li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.tips p, .parent-note p {
+    margin-bottom: 10px;
+}
+
+.done-check label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.done-check input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
